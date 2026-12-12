@@ -71,7 +71,7 @@ if (currencyBtn) {
 renderFeaturedGallery();
 renderPackages();
 // 1. PUT YOUR OWN WHATSAPP NUMBER HERE (No '+' sign, no spaces)
-const STUDIO_WHATSAPP = "250783146309";
+const STUDIO_WHATSAPP = "250794642921";
 
 document.addEventListener("DOMContentLoaded", () => {
   // Pre-select package if coming from packages.html
