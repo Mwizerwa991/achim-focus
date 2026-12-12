@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book a Session | Achim Focus Photography</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="index.html" class="logo">ACHIM <span>FOCUS</span></a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="packages.html">Packages</a>
+        <a href="booking.html" class="active">Book Now</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="currency-toggle" class="btn-outline">RWF</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Booking Section -->
+  <section class="section container">
+    <div class="booking-grid">
+      
+      <!-- Left: Studio Info -->
+      <div>
+        <span class="badge">RESERVE YOUR DATE</span>
+        <h1 style="font-size: 2.2rem; margin-bottom: 14px;">Book Your Photo Session</h1>
+        <p style="color: var(--text-muted); margin-bottom: 24px;">
+          Fill in your event details and send your request directly to Achim Focus via WhatsApp for fast confirmation.
+        </p>
+
+        <div class="contact-card">
+          <p><strong>Studio Hours:</strong> Mon – Sun, 8:00 AM – 7:00 PM</p>
+          <p><strong>Coverage Area:</strong> Kigali, Kamonyi &amp; Nationwide</p>
+          <p><strong>Deposit:</strong> 30% secures your event date</p>
+        </div>
+      </div>
+
+      <!-- Right: Booking Form -->
+      <form id="booking-form" class="booking-form">
+        <label>
+          Your Full Name
+          <input type="text" id="client-name" placeholder="e.g. Jean Claude Mugabo" required />
+        </label>
+
+        <label>
+          Phone / WhatsApp Number
+          <input type="tel" id="client-phone" placeholder="e.g. +250 788 000 000" required />
+        </label>
+
+        <label>
+          Select Package
+          <select id="package-select">
+            <option value="Normal & Studio Portrait">Normal &amp; Studio Portrait</option>
+            <option value="Ceremony & Event Coverage">Ceremony &amp; Event Coverage</option>
+            <option value="Full Wedding Story">Full Wedding Story</option>
+            <option value="Custom Event Quote">Custom Event Quote</option>
+          </select>
+        </label>
+
+        <label>
+          Event Date
+          <input type="date" id="event-date" required />
+        </label>
+
+        <label>
+          Location &amp; Notes
+          <textarea id="event-notes" rows="3" placeholder="Tell us the venue, ceremony type, or any special requests..."></textarea>
+        </label>
+
+        <button type="submit" class="btn-primary full-width">Send Booking via WhatsApp</button>
+      </form>
+
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>&copy; 2026 Achim Focus Photography. All rights reserved.</p>
+      <p>Fast Booking Confirmation via WhatsApp</p>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

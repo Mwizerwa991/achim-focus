@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio | Achim Focus Photography</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="index.html" class="logo">ACHIM <span>FOCUS</span></a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="portfolio.html" class="active">Portfolio</a>
+        <a href="packages.html">Packages</a>
+        <a href="booking.html">Book Now</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="currency-toggle" class="btn-outline">RWF</button>
+        <a href="booking.html" class="btn-primary">Book a Shoot</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Portfolio Section -->
+  <section class="section container">
+    <div class="section-header">
+      <h1>Our Photography Work</h1>
+      <p>Click any category to filter or click a photo to view it full-screen</p>
+    </div>
+
+    <!-- Filter Buttons -->
+    <div class="filter-bar">
+      <button class="filter-btn active" data-category="All">All</button>
+      <button class="filter-btn" data-category="Weddings">Weddings</button>
+      <button class="filter-btn" data-category="Ceremonies">Ceremonies</button>
+      <button class="filter-btn" data-category="Portraits">Portraits</button>
+    </div>
+
+    <!-- Gallery Grid -->
+    <div id="portfolio-grid" class="product-grid"></div>
+  </section>
+
+  <!-- Full-Screen Lightbox Modal -->
+  <div id="lightbox" class="lightbox">
+    <button id="close-lightbox" class="close-btn lightbox-close">&times;</button>
+    <img id="lightbox-img" src="" alt="Full view" />
+    <p id="lightbox-caption"></p>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>&copy; 2026 Achim Focus Photography. All rights reserved.</p>
+      <p>Weddings • Ceremonies • Studio &amp; Outdoor Portraits</p>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
